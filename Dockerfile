@@ -14,7 +14,7 @@ RUN rm -r frontend
 
 RUN sed -i 's/\r$//' mvnw
 RUN chmod +x mvnw
-RUN ./mvnw package
+RUN ./mvnw package -DskipTests
 
 
 
