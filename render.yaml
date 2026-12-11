@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: cylo
+    runtime: docker
+    plan: free
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DATABASE
+        value: Cylo
+      - key: AUTH0_DOMAIN
+        sync: false
+      - key: OPEN_AI_KEY
+        sync: false
+      - key: VITE_AUTH0_DOMAIN
+        sync: false
+      - key: VITE_AUTH0_CLIENT_ID
+        sync: false
