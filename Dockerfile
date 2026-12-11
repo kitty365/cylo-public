@@ -1,8 +1,8 @@
-FROM openjdk:21-jdk-slim
+FROM eclipse-temurin:21-jdk-jammy
 RUN apt-get update && apt-get install -y curl \
   && curl -sL https://deb.nodesource.com/setup_20.x | bash - \
   && apt-get install -y nodejs \
-  && curl -L https://www.npmjs.com/install.sh | npm_install="10.2.3" | sh
+  && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /usr/src/app
 
