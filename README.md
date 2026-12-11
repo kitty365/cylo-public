@@ -3,7 +3,10 @@
 ![Branches](.github/badges/branches.svg)
 
 # Cylo
-Dein achtsamer Zyklusbegleiter 
+Dein achtsamer Zyklusbegleiter
+
+**Live Demo:** [cylo.onrender.com](https://cylo.onrender.com)
+**Repository:** [github.com/kitty365/cylo-public](https://github.com/kitty365/cylo-public)
 
 # Inhaltsverzeichnis
 - [Einleitung](#einleitung)
